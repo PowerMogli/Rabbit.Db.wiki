@@ -1,7 +1,6 @@
 ## How to use
 
 ### Attributes
-All attributes are an alternative. If you name your class like your table and your properties like your columns you don´t have to use attributes.
 #### Usage
 ```csharp
 [Table("Posts")]
@@ -25,6 +24,8 @@ class Post
     public string Id { get; set; }
 }
 ```
+#### Pay attention
+All attributes are an alternative. If you name your class like your table and your properties like your columns you don´t have to use attributes.
 
 ### Entity class
 ```csharp
