@@ -1,26 +1,8 @@
-## Attributes
-### Usage
-```csharp
-[Table("Posts")]
-class Post
-{
-    [Column("NameOfYourColumn")]
-    public int Id { get; set; }
-}
-```
-### Attribute values
-```csharp
-[Table("NameOfYourTable", AlternativePKs = "FirstPK, SecondPK")]
-[Column("NameOfYourColumn", AutoNumber = true, DbType = DbType.AnsiString, IsNullable = true, IsPrimaryKey = true, Size = 30)]
-```
-### Pay attention
-#### Convention over Configuration
-All attributes are an _alternative_. If you name your class like your table and your properties like your columns you don´t have to use attributes _at all_.
-#### Alternative primary keys
-If you use an alternative primary key all primary key information gathered from `Column`-Attribute or through the information.schema from database will be ignored.
+## [[Attributes]]
+Learn how to use and what values you can provide to each.
 
 ## Entity class
-If you decide to use the `Entity` class all changes made by you to your properties will be tracked by RabbitDB. But if you decide to not use the `Entity` class - this could be because of on-time-inheritance-problem-by-C# - RabbitDB has no chance to track changes made by you to your instances.
+If you decide to use the `Entity` class all changes made by you to your properties will be tracked by RabbitDB. But if you decide to not use the `Entity` class - this could be because of one-shot-inheritance-problem-by-C# - RabbitDB has no chance to track changes made by you to your instances.
 ```csharp
 [Table("Posts")]
 class Post : Entity
