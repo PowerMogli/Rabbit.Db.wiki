@@ -1,4 +1,5 @@
-# To use with [[Entity]] or [[EntityCollection]]:
+# To use with [[Entity]] or [[EntityCollection]]
+Consider class `Post` used here inherits from [[Entity]]
 ```csharp
 Registrar<DbEngine>.Register("MyCompany.Department.ModuleX.*", DbEngine.SqlServer);
 Registrar<string>.Register("MyCompany.Department.ModuleX.*", @"YourConnectionStringHere");
