@@ -1,6 +1,9 @@
 ## How to use
 
 ### Entity class
+
+All attributes are an alternative. If you name your class like your table and your properties like your columns you don´t have to use attributes.
+
 ```csharp
 [Table("Posts")]
 class Post : Entity
