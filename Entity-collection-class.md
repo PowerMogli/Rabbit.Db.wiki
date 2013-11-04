@@ -1,6 +1,6 @@
 # Info
 
-`EntitCollection` is a collection of POCOs which use [[Entity]].
+`EntitCollection` is a collection of POCOs which use [[Entity class]].
 ```csharp
 EntityCollection<Post> postCollection = new EntityCollection<Post>();
 postCollection.LoadAll();
