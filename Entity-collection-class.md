@@ -1,6 +1,15 @@
 # Info
 
-`EntitCollection` is a collection of POCOs which use [[Entity class]].
+`EntitCollection` is a collection of POCOs which use the [[Entity class]].
+
+# When and why to use
+* If you don`t wish to use [[DbSession]]
+* If you want to persist changes (deletions, updates) in a single statement for all items in collection.
+* If you want to delete all items in a single statement.
+* If you want to find your entity in the collection by key more easily.
+* If you want to have change tracking.
+
+# Usage
 ```csharp
 EntityCollection<Post> postCollection = new EntityCollection<Post>();
 postCollection.LoadAll();
