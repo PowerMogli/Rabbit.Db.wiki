@@ -4,4 +4,12 @@ An OR/M tool is a programming technique for converting data between incompatible
 
 ## Features
 
-
+* Alternative primary keys,
+* Attributes are can - but must not - be used
+* All table information are gathered from db server.
+* Custom mappings
+* Multiple resultsets
+* Usage of lambda expressions for where clause
+* A collection of entities (entitycollection)
+* Entity class to inherit from
+* Change tracking (only for classes which inherit from entity)
