@@ -18,6 +18,16 @@ using (DbSession dbSession = new DbSession(typeof(this)))
     ...
 }
 ```
+# Transactional execution support
+```csharp
+using (DbSession dbSession = new DbSession(typeof(Program)))
+{
+    using (IDbTransaction transaction = dbSession.BeginTransaction(IsolationLevel.ReadUncommitted))
+    {
+       ...
+    }
+}
+```
 # Command execution
 ```csharp
 // to fetch a scalar value
