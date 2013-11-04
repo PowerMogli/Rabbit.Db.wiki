@@ -6,6 +6,7 @@ An OR/M tool is a programming technique for converting data between incompatible
 * Session ([[DbSession]]) based command execution
 * [Alternative primary keys](https://github.com/PowerMogli/RabbitDB/wiki/Attributes#alternative-primary-keys)
 * [[Attributes]] can - but must not - be used ([Convention over configuration](https://github.com/PowerMogli/RabbitDB/wiki/Attributes#convention-over-configuration))
+* Simple POCOs (see [Convention over configuration](https://github.com/PowerMogli/RabbitDB/wiki/Attributes#convention-over-configuration))
 * All table information are gathered from db server
 * [Custom mappings](https://github.com/PowerMogli/RabbitDB/wiki/Custom-mapping)
 * [Multiple resultsets](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#multiple-resultsets)
