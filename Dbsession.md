@@ -53,7 +53,7 @@ var entity = dbSession.GetEntity<Post>(post => post.CreatedOn >= DateTime.Now);
 // fetch a single value
 var value = dbSession.GetValue<int>("SELECT COUNT(*) FROM Posts");
 ```
-# Special feature
+# Multiple resultsets
 ```csharp
 // Multiple results - no problem
 var sql = @"SELECT * FROM Posts WHERE Type=@Type AND IsActive=@Active;
