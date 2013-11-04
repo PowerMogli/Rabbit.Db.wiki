@@ -1,6 +1,6 @@
 # Info
 
-`EntitCollection` is a collection of POCOs which use the [[Entity]].
+`EntitCollection` is a collection of POCOs which uses the [[Entity]].
 
 # When and why to use
 * If you don`t wish to use [[DbSession]]
