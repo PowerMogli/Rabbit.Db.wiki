@@ -24,17 +24,7 @@ using (DbSession dbSession = new DbSession(typeof(Program)))
 {
     using (IDbTransaction transaction = dbSession.BeginTransaction(IsolationLevel.ReadUncommitted))
     {
-       try
-       {
-          ...
-          transaction.Commit();
-       }
-       catch
-       {
-          // Logging
-          ... 
-          transaction.Rollback();
-       }
+       ...
     }
 }
 ```
