@@ -16,4 +16,4 @@ class Post
 ## Convention over Configuration
 All attributes are an _alternative_. If you name your class like your table and your properties like your columns you don´t have to use attributes _at all_.
 ## Alternative primary keys
-If you use an alternative primary key all primary key information gathered from `Column`-Attribute or through the information.schema from database will be ignored.
+If you use an alternative primary key all primary key information gathered from [ColumnAttribute](https://github.com/PowerMogli/RabbitDB/blob/master/src/RabbitDB/Attributes/ColumnAttribute.cs) or through the information.schema from database will be ignored.
