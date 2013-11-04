@@ -3,13 +3,15 @@ RabbitDB is an open source OR/M tool originally written by Albert Slupianek. It 
 An OR/M tool is a programming technique for converting data between incompatible type systems in object-oriented programming languages and it abstracts away the access to the database for the client (enduser).
 
 ## Features
-
+* Session ([[DbSession]]) based command execution
 * Alternative primary keys
-* Attributes can - but must not - be used (Convention over Configuration)
+* [[Attributes]] can - but must not - be used (Convention over Configuration)
 * All table information are gathered from db server
-* Custom mappings
+* [[Custom Mappings]]
 * Multiple resultsets
 * Usage of lambda expressions for where clause
-* A collection of entities (entitycollection)
-* Entity class to inherit from
+* A collection of entities ([[EntityCollection]])
+* [[Entity]] class to inherit from
 * Change tracking (only for classes which inherit from entity)
+* Execution of [[Stored Procedures]]
+* Transactional execution support
