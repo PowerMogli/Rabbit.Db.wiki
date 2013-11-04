@@ -14,6 +14,7 @@ class Post
 #### Attribute values
 ```csharp
 [Table("NameOfYourTable", AlternativePKs = "FirstPK, SecondPK")]
+class Post 
 {
     [Column("NameOfYourColumn",
             AutoNumber = true,
