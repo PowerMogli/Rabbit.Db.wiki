@@ -14,4 +14,4 @@ An OR/M tool is a programming technique for converting data between incompatible
 * [[Entity]] class to inherit from
 * Change tracking (only for classes which inherit from [[Entity]])
 * Execution of [[Stored Procedures]]
-* Transactional execution support
+* [Transactional execution support](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#transactional-execution-support)
