@@ -1,7 +1,7 @@
 # To use with [[Entity]] or [[EntityCollection]]:
 ```csharp
-Registrar<DbEngine>.Register("RabbitDB.Program.*", DbEngine.SqlServer);
-Registrar<string>.Register("RabbitDB.Program.*", @"YourConnectionStringHere");
+Registrar<DbEngine>.Register("MyCompany.Department.ModuleX.*", DbEngine.SqlServer);
+Registrar<string>.Register("MyCompany.Department.ModuleX.*", @"YourConnectionStringHere");
 
 var post = new Post();
 post.Id = 16;
