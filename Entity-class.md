@@ -45,6 +45,16 @@ post.Id = 6;
 post.MarkForDeletion();
 post.PersistChanges();
 ```
+## Events
+```csharp
+var post = new Post();
+post.EntityUpdated += (s, e) => { ... ; };
+// or
+post.EntityDeleted += (s, e) => { ... ; };
+// or
+post.EntityInserted += (s, e) => { ... ; };
+```
+
 ## Pay attention
 If you decide to inherit from `Entity` you have to register your connection string and the used `DbEngine`.
 On the assumption you have your class in the namespace `MyCompany.Department.ModuleX`, this is the registration it has to look like:
