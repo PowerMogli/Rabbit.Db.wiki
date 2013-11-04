@@ -1,4 +1,4 @@
-# Custom mappings for [[Entity]]:
+# To use with [[Entity]] or [[EntityCollection]]:
 ```csharp
 Registrar<DbEngine>.Register("RabbitDB.Program.*", DbEngine.SqlServer);
 Registrar<string>.Register("RabbitDB.Program.*", @"YourConnectionStringHere");
