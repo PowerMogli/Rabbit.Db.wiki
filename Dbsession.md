@@ -12,7 +12,7 @@ using (DbSession dbSession = new DbSession(@"YourConnectionString"))
 {
     ...
 }
-// or to uses registered connection string and DbEngine for types namespace. see [[Entity]]
+// or to uses registered connection string and DbEngine for types namespace
 using (DbSession dbSession = new DbSession(typeof(this))) 
 {
     ...
