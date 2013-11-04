@@ -15,7 +15,7 @@ public class ExampleProcedure : SqlStoredProcedure
     public string TicketID
     {
         get { return base.GetParameterValue<string>("@pTicketID"); }
-        set { base.AddParameter("@pTicketID", value, DbType.AnsiString, 255); }
+        set { base.AddParameter("@pTicketID", value, DbType.AnsiString, 255, ParameterDirection.Output); }
     }
     
     public Guid ProcessGuid
