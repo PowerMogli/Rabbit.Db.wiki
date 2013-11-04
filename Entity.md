@@ -35,7 +35,7 @@ var post = new Post();
 post.Id = 6;
 post.Load();
 
-post.AuthorId = 444
+post.AuthorId = 444; // this is a change
 post.PersistChanges();
 ```
 ## Deleting
