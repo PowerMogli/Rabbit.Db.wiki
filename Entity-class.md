@@ -47,8 +47,8 @@ post.PersistChanges();
 ```
 ## Pay attention
 If you decide to inherit from `Entity` you have to register your connection string and the used `DbEngine`.
-`Company.Module.*` is the namespace for which you want to register the connection string and the `DbEngine`.
+On the assumption you have your class in the namespace `MyCompany.Department.ModuleX`, this is the registration it has to look like:
 ```csharp
-Registrar<string>.Register("Company.Module.*", @"YourConnectionString");
-Registrar<DbEngine>.Register("Company.Module.*", DbEngine.SqlServer);
+Registrar<string>.Register("MyCompany.Department.ModuleX.*", @"YourConnectionString");
+Registrar<DbEngine>.Register("MyCompany.Department.ModuleX.*", DbEngine.SqlServer);
 ```
