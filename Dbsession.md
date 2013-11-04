@@ -7,12 +7,12 @@ using (DbSession dbSession = new DbSession(@"YourConnectionString", DbEngine.MyS
 {
     ...
 }
-
+// or
 using (DbSession dbSession = new DbSession(@"YourConnectionString")) // SqlServer by default
 {
     ...
 }
-
+// or
 using (DbSession dbSession = new DbSession(typeof(this))) // uses registered connection string and DbEngine for types namespace.
 {
     ...
