@@ -53,10 +53,3 @@ var multiSet = dbSession.ExecuteMultiple(sql, new { Id = 1, Type = PostType.Post
 var posts = multiSet.Read<Post>();
 var users = multiSet.Read<Users>();
 ```
-# Pay attention
-Change tracking is a costly operation when you load a lot of entities and your POCO class uses [[Entity]].
-To avoid change tracking in [[EntityCollection]] and [[Entity]] (just for data loading) do this:
-```csharp
-// disables change tracking
-DbSession.Configuration.AutoDetectChangesEnabled = false;
-```
