@@ -21,6 +21,6 @@ If you use an alternative primary key all primary key information gathered from 
 Consider you changed your table (new schema, new columns, etc.). Then you can flush all table information by:
 ```csharp
 DbSchemaAllocator.Flush();
-// or only a specific table
+// or only for a specific table
 DbSchemaAllocator.Flush(tableName);
 ```
