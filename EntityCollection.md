@@ -1,6 +1,6 @@
 # Info
 
-`EntitCollection` is a collection of POCOs which uses the [[Entity]] class as items.
+[EntityCollection](https://github.com/PowerMogli/RabbitDB/blob/master/src/RabbitDB/Entity/EntityCollection.cs) is a collection of POCOs which uses the [[Entity]] class as items.
 
 # When and why to use
 * If you don`t wish to use [[DbSession]]
