@@ -20,8 +20,7 @@ All attributes are an _alternative_. If you name your class like your table and 
 If you use an alternative primary key all primary key information gathered from `Column`-Attribute or through the information.schema from database will be ignored.
 
 ## Entity class
-If you decide to use the `Entity` class you get the option to track your changes. 
-But if you use your own POCO classes you have no chance to track made changes to your instances.
+If you decide to use the `Entity` class all changes made by you to your properties will be tracked by RabbitDB. But if you decide to not use the `Entity` class - this could be because of on-time-inheritance-problem-by-C# - RabbitDB has no chance to track changes made by you to your instances.
 ```csharp
 [Table("Posts")]
 class Post : Entity
