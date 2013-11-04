@@ -29,7 +29,7 @@ post.Id = 6;
 post.Load();
 ```
 ## Updating
-If you change a property to an other value then the original one which was loaded, RabbitDB tracks this change and executes an update command by calling PersistChanges() on the entity.
+If you change a property to an other value then the original one which was loaded, RabbitDB tracks this change and executes an update command by calling `PersistChanges()` on the entity.
 ```csharp
 var post = new Post();
 post.Id = 6;
@@ -46,7 +46,7 @@ post.MarkForDeletion();
 post.PersistChanges();
 ```
 ## Attention
-If you decide to inherit from `Entity` you have to register your connection string and the used DbEngine.
+If you decide to inherit from `Entity` you have to register your connection string and the used `DbEngine`.
 ```csharp
 Registrar<string>.Register("Company.Module.*", @"YourConnectionString");
 Registrar<DbEngine>.Register("Company.Module.*", DbEngine.SqlServer);
