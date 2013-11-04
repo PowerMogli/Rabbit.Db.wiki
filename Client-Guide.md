@@ -16,7 +16,10 @@ class Post
 [Column("NameOfYourColumn", AutoNumber = true, DbType = DbType.AnsiString, IsNullable = true, IsPrimaryKey = true, Size = 30)]
 ```
 #### Pay attention
+##### Convention over Configuration
 All attributes are an alternative. If you name your class like your table and your properties like your columns you don´t have to use attributes.
+##### Alternative primary keys
+If you use an alternative primary key all primary key information gathered from `Column`-Attribute or through the information.schema from database will be ignored.
 
 ### Entity class
 ```csharp
