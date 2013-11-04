@@ -7,13 +7,13 @@ using (DbSession dbSession = new DbSession(@"YourConnectionString", DbEngine.MyS
 {
     ...
 }
-// or
-using (DbSession dbSession = new DbSession(@"YourConnectionString")) // SqlServer by default
+// or with SQL Server by default
+using (DbSession dbSession = new DbSession(@"YourConnectionString"))
 {
     ...
 }
-// or
-using (DbSession dbSession = new DbSession(typeof(this))) // uses registered connection string and DbEngine for types namespace.
+// or to uses registered connection string and DbEngine for types namespace. see [[Entity]]
+using (DbSession dbSession = new DbSession(typeof(this))) 
 {
     ...
 }
