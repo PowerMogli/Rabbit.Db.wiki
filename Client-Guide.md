@@ -1,5 +1,6 @@
 ## How to use
 
+### Entity class
 ```csharp
 [Table("Posts")]
 class Post : Entity
