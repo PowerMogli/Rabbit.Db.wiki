@@ -25,7 +25,7 @@ class Post : Entity
 ## Loading
 Before you try to load an entity with the extension method `Load()` you have to set your primary key(s).
 ```csharp
-post.Id = 6;
+post.Id = 6; // Id is the primary key here
 post.Load();
 ```
 ## Updating
