@@ -45,7 +45,7 @@ post.Id = 6;
 post.MarkForDeletion();
 post.PersistChanges();
 ```
-## Attention
+## Pay attention
 If you decide to inherit from `Entity` you have to register your connection string and the used `DbEngine`.
 ```csharp
 Registrar<string>.Register("Company.Module.*", @"YourConnectionString");
