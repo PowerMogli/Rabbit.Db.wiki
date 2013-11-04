@@ -1,5 +1,5 @@
 # Info
-`DbSession` is probably the most important class in the eco-system of RabbitDB. It is the entry point for you to execute all database queries. But you don´t have to use `DbSession` if you decide to use [[EntityCollection]] or [[Entity]].
+[DbSession](https://github.com/PowerMogli/RabbitDB/blob/master/src/RabbitDB/DbSession.cs) is probably the most important class in the eco-system of RabbitDB. It is the entry point for you to execute all database queries. But you don´t have to use [DbSession](https://github.com/PowerMogli/RabbitDB/blob/master/src/RabbitDB/DbSession.cs) if you decide to use [[EntityCollection]] or [[Entity]].
 
 # Construction
 ```csharp
