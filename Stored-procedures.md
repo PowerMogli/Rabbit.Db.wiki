@@ -20,7 +20,7 @@ public class ExampleProcedure : SqlStoredProcedure
     
     public Guid ProcessGuid
     {
-        get { return base.GetParameterValue<string>("@pProcessGuid"); }
+        get { return base.GetParameterValue<Guid>("@pProcessGuid"); }
         set { base.AddParameter("@pProcessGuid", value, DbType.Guid); }
     }
 
