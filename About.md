@@ -8,7 +8,7 @@ An OR/M tool is a programming technique for converting data between incompatible
 * [[Attributes]] can - but must not - be used ([Convention over configuration](https://github.com/PowerMogli/RabbitDB/wiki/Attributes#convention-over-configuration))
 * All table information are gathered from db server
 * [Custom mappings](https://github.com/PowerMogli/RabbitDB/wiki/Custom-mapping)
-* [Multiple resultsets](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#special-feature)
+* [Multiple resultsets](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#multiple-resultsets)
 * [Lambda expression (LINQ)](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#command-execution)
 * A collection of entities ([[EntityCollection]])
 * [[Entity]] class to inherit from
