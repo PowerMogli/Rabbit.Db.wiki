@@ -1,7 +1,5 @@
-## How to use
-
-### Attributes
-#### Usage
+## Attributes
+### Usage
 ```csharp
 [Table("Posts")]
 class Post
@@ -10,18 +8,18 @@ class Post
     public int Id { get; set; }
 }
 ```
-#### Attribute values
+### Attribute values
 ```csharp
 [Table("NameOfYourTable", AlternativePKs = "FirstPK, SecondPK")]
 [Column("NameOfYourColumn", AutoNumber = true, DbType = DbType.AnsiString, IsNullable = true, IsPrimaryKey = true, Size = 30)]
 ```
-#### Pay attention
-##### Convention over Configuration
+### Pay attention
+#### Convention over Configuration
 All attributes are an _alternative_. If you name your class like your table and your properties like your columns you don´t have to use attributes _at all_.
-##### Alternative primary keys
+#### Alternative primary keys
 If you use an alternative primary key all primary key information gathered from `Column`-Attribute or through the information.schema from database will be ignored.
 
-### Entity class
+## Entity class
 ```csharp
 [Table("Posts")]
 class Post : Entity
