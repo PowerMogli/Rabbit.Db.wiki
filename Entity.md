@@ -62,4 +62,4 @@ On the assumption you have your class in the namespace `MyCompany.Department.Mod
 Registrar<string>.Register("MyCompany.Department.ModuleX.*", @"YourConnectionString");
 Registrar<DbEngine>.Register("MyCompany.Department.ModuleX.*", DbEngine.SqlServer);
 ```
-*NOTE*: ALL operations executed for [[Entity]] and even [[EntityCollection]] are executed in the context of a db transaction.
+***NOTE***: ALL operations executed for [[Entity]] and even [[EntityCollection]] are executed in the context of a db transaction.
