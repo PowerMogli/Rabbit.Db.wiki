@@ -4,6 +4,7 @@ The `Entity` class gives you some advantages over simple POCO classes.
 # Advantages
 * Extension methods (Load(), MarkForDeletion() and PersistChanges())
 * Events for INSERT, DELETE and UPDATE
+* No need of DbSession
 * Change tracking (all changes to properties will be tracked)
   If the transaction fails, all internal change tracks will be rolled back.
 
