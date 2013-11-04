@@ -1,5 +1,6 @@
 # Info
 `EntitCollection` is a collection of POCOs which use [[Entity]].
+```csharp
 EntityCollection<Post> postCollection = new EntityCollection<Post>();
 postCollection.LoadAll();
 Post post = postCollection.FindByKey(16);
@@ -10,3 +11,4 @@ postCollection.PersistChanges();
 
 // Or for faster deletion of all entities in collection
 postCollection.DeleteAll();
+```
