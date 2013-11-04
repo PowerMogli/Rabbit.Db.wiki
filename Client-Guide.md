@@ -13,16 +13,7 @@ class Post
 #### Attribute values
 ```csharp
 [Table("NameOfYourTable", AlternativePKs = "FirstPK, SecondPK")]
-class Post 
-{
-    [Column("NameOfYourColumn",
-            AutoNumber = true,
-            DbType = DbType.AnsiString,
-            IsNullable = true,
-            IsPrimaryKey = true, // Is not valid here because of AlternativePKs
-            Size = 30)]
-    public string Id { get; set; }
-}
+[Column("NameOfYourColumn", AutoNumber = true, DbType = DbType.AnsiString, IsNullable = true, IsPrimaryKey = true, Size = 30)]
 ```
 #### Pay attention
 All attributes are an alternative. If you name your class like your table and your properties like your columns you don´t have to use attributes.
