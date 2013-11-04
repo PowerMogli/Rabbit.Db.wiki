@@ -14,4 +14,4 @@ Learn why this is the heart of RabbitDB.
 Learn hot to use stored procedures with RabbitDB.
 
 # [[Custom Mapping]]
-Learn how to take the advantage of use your own mappings.
+Learn how to take the advantage of using your own mappings.
