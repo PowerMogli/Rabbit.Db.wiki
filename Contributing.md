@@ -1,5 +1,3 @@
-# Contributing
-
 One of the great things about open source projects is that anyone can contribute code. RabbitDB has thrived thanks to the contributions of numerous people and we want to encourage everyone to submit their patches freely. To help you in that process, there are several things that you should keep in mind.
 
 ## Use Pull Requests
