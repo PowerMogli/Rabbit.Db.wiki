@@ -4,7 +4,7 @@ An OR/M tool is a programming technique for converting data between incompatible
 
 ## Features
 
-* Alternative primary keys,
+* Alternative primary keys
 * Attributes are can - but must not - be used
 * All table information are gathered from db server.
 * Custom mappings
