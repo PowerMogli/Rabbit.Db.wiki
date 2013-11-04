@@ -19,7 +19,7 @@ class Post
             AutoNumber = true,
             DbType = DbType.AnsiString,
             IsNullable = true,
-            IsPrimaryKey = true,
+            IsPrimaryKey = true, // Is not valid here because of AlternativePKs
             Size = 30)]
     public string Id { get; set; }
 }
