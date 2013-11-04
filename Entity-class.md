@@ -38,7 +38,7 @@ post.Load();
 post.AuthorId = 444
 post.PersistChanges();
 ```
-## Deleting:
+## Deleting
 ```csharp
 var post = new Post();
 post.Id = 6;
