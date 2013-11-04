@@ -23,4 +23,4 @@ To avoid change tracking in [[EntityCollection]] and [[Entity]] (just for data l
 // disables change tracking
 DbSession.Configuration.AutoDetectChangesEnabled = false;
 ```
-If you try to call `PersistChanges()` on [[Entity]] or [[EntityCollection]] you will get an exception thrown at you :). Be warned!!
+If you now try to call `PersistChanges()` on [[Entity]] or [[EntityCollection]] you will get an exception thrown at you :). Be warned!!
