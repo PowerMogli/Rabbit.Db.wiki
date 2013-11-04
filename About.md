@@ -7,7 +7,7 @@ An OR/M tool is a programming technique for converting data between incompatible
 * Alternative primary keys
 * [[Attributes]] can - but must not - be used (Convention over Configuration)
 * All table information are gathered from db server
-* [[Custom Mappings]]
+* [[Custom Mapping]]s
 * Multiple resultsets
 * Usage of lambda expressions for where clause
 * A collection of entities ([[EntityCollection]])
