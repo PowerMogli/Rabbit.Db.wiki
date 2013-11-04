@@ -9,7 +9,7 @@ class Post
 ```
 # Attribute values
 ```csharp
-[Table("NameOfYourTable", AlternativePKs = "FirstPK, SecondPK")]
+[Table("NameOfYourTable", AlternativePKs = "FirstPK, SecondPK", ReadWithNolock = true)]
 [Column("NameOfYourColumn", AutoNumber = true, DbType = DbType.AnsiString, IsNullable = true, IsPrimaryKey = true, Size = 30)]
 ```
 # Pay attention
