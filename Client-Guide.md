@@ -9,3 +9,9 @@ Learn when and why you should use this collection.
 
 # [[DbSession]]
 Learn why this is the heart of RabbitDB.
+
+# [[Stored Procedures]]
+Learn hot to use stored procedures with RabbitDB.
+
+# [[Custom Mapping]]
+Learn how to take the advantage of use your own mappings.
