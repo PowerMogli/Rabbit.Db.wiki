@@ -1,5 +1,6 @@
 ## How to use
-``
+
+```csharp
 [Table("Posts")]
 class Post : Entity
 {
@@ -12,4 +13,4 @@ class Post : Entity
     public int? TopicId { get; set; }
     public bool IsActive { get; set; }
 }
-``
+```
