@@ -9,9 +9,9 @@ An OR/M tool is a programming technique for converting data between incompatible
 * All table information are gathered from db server
 * [Custom mappings](https://github.com/PowerMogli/RabbitDB/wiki/Custom-mapping)
 * [Multiple resultsets](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#special-feature)
-* [Lambda expression (LINQ)](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#command-execution)
+* [Lambda expression] (LINQ)(https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#command-execution)
 * A collection of entities ([[EntityCollection]])
 * [[Entity]] class to inherit from
 * Change tracking (only for classes which inherit from [[Entity]])
 * Execution of [[Stored Procedures]]
-* [Transactional execution support](https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#transactional-execution-support)
+* [Transactional] execution support(https://github.com/PowerMogli/RabbitDB/wiki/Dbsession#transactional-execution-support)
