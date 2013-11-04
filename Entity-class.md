@@ -21,3 +21,33 @@ class Post : Entity
     public bool IsActive { get; set; }
 }
 ```
+
+## Loading
+Before you try to load an entity with the extension method `Load()` you have to set you primary key(s).
+```csharp
+post.Id = 6;
+post.Load();
+```
+## Updating
+If you change a property to an other value then the original one which was loaded, RabbitDB tracks this change and executes an update command by calling PersistChanges() on the entity.
+```csharp
+var post = new Post();
+post.Id = 6;
+post.Load();
+
+post.AuthorId = 444
+post.PersistChanges();
+```
+## Deleting:
+```csharp
+var post = new Post();
+post.Id = 6;
+post.MarkForDeletion();
+post.PersistChanges();
+```
+## Attention
+If you decide to inherit from `Entity` you have to register your connection string and the used DbEngine.
+```csharp
+Registrar<string>.Register("Company.Module.*", @"YourConnectionString");
+Registrar<DbEngine>.Register("Company.Module.*", DbEngine.SqlServer);
+```
