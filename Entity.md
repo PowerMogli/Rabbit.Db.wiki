@@ -1,5 +1,5 @@
 # Info
-The `Entity` class gives you some advantages over simple POCO classes.
+The [Entity](https://github.com/PowerMogli/RabbitDB/blob/master/src/RabbitDB/Entity/Entity.cs) class gives you some advantages over simple POCO classes.
 
 # Advantages
 * Extension methods (Load(), MarkForDeletion() and PersistChanges())
