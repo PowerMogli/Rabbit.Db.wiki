@@ -17,6 +17,14 @@ public class ExampleProcedure : SqlStoredProcedure
         get { return base.GetParameterValue<string>("@pTicketID"); }
         set { base.AddParameter("@pTicketID", value, DbType.AnsiString, 255); }
     }
+    
+    public Guid ProcessGuid
+    {
+        get { return base.GetParameterValue<string>("@pProcessGuid"); }
+        set { base.AddParameter("@pProcessGuid", value, DbType.Guid); }
+    }
+
+    ... // and much more properties
 }
 
 // Any where else
@@ -25,7 +33,7 @@ ExampleProcedure procedure = new ExampleProcedure();
 procedure.TicketID = "TicketID_To_Work_With";
 procedure.Execute();
 ```
-Or within a DbSession:
+Or within a [[DbSession]]:
 ```csharp
 using (DbSession dbSession = new DbSession("YourConnectionStringHere", DbEngine.SqlServer))
 {
